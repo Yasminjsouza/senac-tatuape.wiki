@@ -12,5 +12,17 @@ Cooler para Processador DeepCool AK500 ZERO DARK, 120mm, Intel-AMD, Black, R-AK5
 total:6.779,64
 
 
+para um cliente:
+
+Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001084WOF
+Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7, DLSS, Ray Tracing, 912-V535-029
+Placa Mãe MSI B650M Gaming Plus WIFI, Chipset B650, AMD AM5, MATX, DDR5
+SSD Adata Legend 800, 1TB, M.2 2280 NVMe Leitura 3500MBs, Gravação 2800MBs, ALEG-800-1000GCS
+Memória DDR5 Kingston FURY Beast, 16GB (2x8GB), 6000MHz, Preto, KF560C30BBEK2-16
+Fonte Redragon RGPS, 750W, RGB, 80 Plus Gold, PFC Ativo, Full Modular, GC-PS006-1
+Cooler para Processador DeepCool AK500 ZERO DARK, 120mm, Intel-AMD, Black, R-AK500-BKNNMT-G-1
+Monitor Gamer Duex, 27 Pol, Full HD, Curvo, 1ms, 180Hz, VA, FreeSync, HDMI/DP, DXMO27CF180
+Gabinete Gamer SuperFrame Drakor, Mid Tower, Vidro Temperado, ATX, Com 4 Fans ARGB, Preto, SF-CS-DKMAB4F
+
 
 
