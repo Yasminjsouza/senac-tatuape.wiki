@@ -4,3 +4,13 @@ Placa Mãe MSI PRO B650M-P, Chipset B650, AMD AM5, M-ATX, DDR5, 911-7E28-001
 Memória DDR5 Kingston FURY Beast, 16GB (2x8GB), 6000MHz, Preto, KF560C30BBEK2-16
 SSD Adata Legend 710, 1TB, M.2 2280 NVMe Leitura 2.400MBs, Gravação 1.800MBs, ALEG-710-1TCS
 Fonte Duex Pulse Pro, 500W, 80 Plus Bronze, TecLab, PFC Ativo, Preto
+Gabinete Gamer Ninja Cloud, Mid Tower, Vidro Temperado, ATX, Black, Sem Fonte, Com 4 Fans Rainbow, GN-CS-CLMTB4F
+Cooler para Processador DeepCool AK500 ZERO DARK, 120mm, Intel-AMD, Black, R-AK500-BKNNMT-G-1
+
+
+
+total:6.779,64
+
+
+
+
